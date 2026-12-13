@@ -1,0 +1,2 @@
+Q1: It is fine for the lab because we want quick results, but in production one attempt might not be enough to confirm a problem. Multiple attempts can prevent false alarms and unnecessary alert noise.
+Q2: We shut down the Nginx container, causing both service checks to fail. This shows that multiple alerts can share a single root cause, which should be identified before trying to fix individual problems.
